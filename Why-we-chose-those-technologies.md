@@ -111,3 +111,55 @@ Key advantages:
 - Git for version control
 - Docker and Docker Compose
 - Python development tools
+
+## References & Documentation
+
+### Core Technologies
+- Python
+  - [Python Official Documentation](https://docs.python.org/3.13/)
+  - [Python Package Index (PyPI)](https://pypi.org/)
+  - [Python Type Hints Documentation](https://docs.python.org/3/library/typing.html)
+
+- FastAPI
+  - [FastAPI Official Documentation](https://fastapi.tiangolo.com/)
+  - [FastAPI GitHub Repository](https://github.com/tiangolo/fastapi)
+  - [Starlette Documentation](https://www.starlette.io/) (FastAPI's foundation)
+
+### Key Dependencies
+- Web Framework
+  - [Uvicorn Documentation](https://www.uvicorn.org/)
+  - [Pydantic Documentation](https://docs.pydantic.dev/)
+  - [Pydantic-Settings Documentation](https://docs.pydantic.dev/latest/concepts/pydantic_settings/)
+
+- Testing
+  - [Pytest Documentation](https://docs.pytest.org/)
+  - [Pytest-cov Documentation](https://pytest-cov.readthedocs.io/)
+  - [Pytest-asyncio Documentation](https://pytest-asyncio.readthedocs.io/)
+  - [HTTPX Documentation](https://www.python-httpx.org/)
+
+- Environment & Configuration
+  - [Python-dotenv Documentation](https://github.com/theskumar/python-dotenv)
+  - [Requests Documentation](https://requests.readthedocs.io/)
+
+### Infrastructure
+- Docker
+  - [Docker Documentation](https://docs.docker.com/)
+  - [Docker Compose Documentation](https://docs.docker.com/compose/)
+
+- Development Tools
+  - [Pipenv Documentation](https://pipenv.pypa.io/)
+  - [Coverage.py Documentation](https://coverage.readthedocs.io/)
+
+### PDF Processing
+- XPdfReader
+  - [XPdf Official Website](https://www.xpdfreader.com/)
+  - [XPdf Tools Documentation](https://www.xpdfreader.com/pdftotext-man.html)
+
+### System Dependencies
+- [GCC Documentation](https://gcc.gnu.org/onlinedocs/)
+- [Poppler Utils Documentation](https://poppler.freedesktop.org/)
+
+### Best Practices & Style Guides
+- [Python PEP 8 Style Guide](https://peps.python.org/pep-0008/)
+- [FastAPI Best Practices](https://fastapi.tiangolo.com/advanced/best-practices/)
+- [Docker Best Practices](https://docs.docker.com/develop/develop-images/dockerfile_best-practices/)
