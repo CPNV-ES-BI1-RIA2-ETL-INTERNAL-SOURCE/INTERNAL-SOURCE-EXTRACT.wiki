@@ -101,11 +101,6 @@ Key advantages:
 - Python 3.13
 - Docker
 - XPdfReader
-- System dependencies:
-  - gcc
-  - libpq-dev
-  - build-essential
-  - poppler-utils
 
 ### Development
 - Git for version control
@@ -156,7 +151,6 @@ Key advantages:
   - [XPdf Tools Documentation](https://www.xpdfreader.com/pdftotext-man.html)
 
 ### System Dependencies
-- [GCC Documentation](https://gcc.gnu.org/onlinedocs/)
 - [Poppler Utils Documentation](https://poppler.freedesktop.org/)
 
 ### Best Practices & Style Guides
