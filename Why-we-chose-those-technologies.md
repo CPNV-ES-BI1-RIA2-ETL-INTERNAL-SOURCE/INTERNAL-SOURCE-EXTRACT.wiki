@@ -150,9 +150,6 @@ Key advantages:
   - [XPdf Official Website](https://www.xpdfreader.com/)
   - [XPdf Tools Documentation](https://www.xpdfreader.com/pdftotext-man.html)
 
-### System Dependencies
-- [Poppler Utils Documentation](https://poppler.freedesktop.org/)
-
 ### Best Practices & Style Guides
 - [Python PEP 8 Style Guide](https://peps.python.org/pep-0008/)
 - [FastAPI Best Practices](https://fastapi.tiangolo.com/advanced/best-practices/)
